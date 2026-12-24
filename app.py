@@ -1,4 +1,4 @@
-#Python program to check Leap Year using flask
+#Python program to check Leap Year using Flask
 import calendar
 from flask import Flask, request, render_template_string
 
